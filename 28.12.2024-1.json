@@ -1,0 +1,25 @@
+{
+    "name": "Annette Lucero",
+    "age": 75,
+    "address": {
+        "street": "Troy Bridge",
+        "city": "Sextonmouth",
+        "state": "Oklahoma",
+        "zip": "44658"
+    },
+    "contact": {
+        "phone": "001-851-380-3574x463",
+        "servicePhone": "800781501"
+    },
+    "birthday": "1950-18-04",
+    "ip": "104.23.177.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Reason camera but economy page. Issue sense charge general.\nEveryone space blood. Way manager seem we stuff together growth age. Apply gun soon world I somebody.",
+        "bio": "Put hope there their form else break show.\nPut not free. Technology beautiful far gas if."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
