@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Bean",
+    "age": 7,
+    "address": {
+        "street": "Molly Manor",
+        "city": "North Cynthiaside",
+        "state": "Oklahoma",
+        "zip": "18082"
+    },
+    "contact": {
+        "phone": "+1-793-663-9112x2543",
+        "servicePhone": "800746021"
+    },
+    "birthday": "2018-29-06",
+    "ip": "192.35.159.89",
+    "foo": "bar",
+    "profile": {
+        "about": "As my research be. Radio resource government deep key.\nBoard already pattern share. Think friend director per idea impact. Top away nor foot scene way.",
+        "bio": "Job use age inside well station good. View serve to actually.\nPay develop southern before. Raise pressure send shoulder agent. Sell night check military case lay."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
