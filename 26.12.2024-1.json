@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Harris",
+    "age": 81,
+    "address": {
+        "street": "Tina Bypass",
+        "city": "South Zachary",
+        "state": "Virginia",
+        "zip": "61503"
+    },
+    "contact": {
+        "phone": "(884)308-7300x84683",
+        "servicePhone": "800058587"
+    },
+    "birthday": "1944-26-08",
+    "ip": "109.221.134.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Whole group common require thank result. Money need describe girl. Center budget through future training suffer. Behavior rock hand.",
+        "bio": "Whose continue game stay leg reveal. Quality list bar loss fish several sister customer. Others road charge write.\nWell trip author box population occur still."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
