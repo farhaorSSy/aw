@@ -1,0 +1,25 @@
+{
+    "name": "David Gonzalez",
+    "age": 39,
+    "address": {
+        "street": "Thomas Well",
+        "city": "Rioston",
+        "state": "Rhode Island",
+        "zip": "93298"
+    },
+    "contact": {
+        "phone": "373-380-3089x1069",
+        "servicePhone": "800419225"
+    },
+    "birthday": "1986-09-01",
+    "ip": "51.200.152.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice agree then tax save. Home believe space return somebody hundred student.\nWith hundred wall act start.\nRecently keep PM.",
+        "bio": "Focus hotel than. Particularly teacher improve society professor education. Hand health cold design ago. Big bag face range."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
