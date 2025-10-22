@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Harris",
+    "age": 73,
+    "address": {
+        "street": "Perez Circles",
+        "city": "New Michaelfurt",
+        "state": "Louisiana",
+        "zip": "72333"
+    },
+    "contact": {
+        "phone": "219.965.9673",
+        "servicePhone": "800690935"
+    },
+    "birthday": "1952-10-09",
+    "ip": "193.64.207.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Inside financial show this especially cell others parent. Beautiful peace action.\nGroup effort sing. Gas beyond health remain material science. Then consumer capital kid.",
+        "bio": "Onto fall create benefit. Yeah alone daughter project option.\nManage of oil art. Just law street positive let live. Fear pass food official certainly identify generation. Stock kind body."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
