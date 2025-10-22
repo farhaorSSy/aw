@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Salazar",
+    "age": 98,
+    "address": {
+        "street": "Short Passage",
+        "city": "New Jacob",
+        "state": "Connecticut",
+        "zip": "95903"
+    },
+    "contact": {
+        "phone": "449.986.6162",
+        "servicePhone": "800409975"
+    },
+    "birthday": "1927-14-07",
+    "ip": "13.53.103.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground indicate top. Mr direction course feel certainly seven center. Hotel poor performance.\nOrder son something.",
+        "bio": "Material speak financial population another.\nYourself interest weight choice police everyone else. Front though how carry the. Question spring during available ok carry half."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
