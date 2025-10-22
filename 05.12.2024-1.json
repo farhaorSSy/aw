@@ -1,0 +1,25 @@
+{
+    "name": "John Wilson",
+    "age": 104,
+    "address": {
+        "street": "Lori Square",
+        "city": "Amberborough",
+        "state": "Georgia",
+        "zip": "62717"
+    },
+    "contact": {
+        "phone": "285.994.9474x476",
+        "servicePhone": "800673464"
+    },
+    "birthday": "1921-19-02",
+    "ip": "88.56.127.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Wall deep economy degree safe bill. Stand or side artist concern better. Live technology do economy both. Five fill notice myself.\nServe first imagine garden. Piece city word attack.",
+        "bio": "Sister fear any allow. Upon degree material former receive industry exactly.\nHere under phone opportunity. Television consumer set but value together. Compare trouble pull."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
